@@ -1,0 +1,24 @@
+# Dependencies
+node_modules
+
+# Next.js
+.next
+next-env.d.ts
+
+# Environment
+.env
+.env.local
+.env.development
+.env.production
+
+# Config (optional)
+eslint.config.mjs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+# Logs
+*.log
+npm-debug.log*
